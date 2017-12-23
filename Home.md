@@ -3,7 +3,6 @@
 1. Pivotal Cloud Foundry
 2. RedHat OpenShift
 
-
 *** DevOps(ALM) 구성 ***
 
 1. 요구사항관리/이슈트랙킹: 
@@ -31,11 +30,9 @@
 6. 테스트 자동화 
    1) qTest
 
-
 *** API Gateway ***
 
 1. APIgee
-
 
 *** 프로젝트 인건비 ****
 1. PM
@@ -49,7 +46,6 @@
 5. Migration 및 통합테스트
 
 6. Infra 및 기타
-
 
 *** 교육 ***
 1. Spring/Spring boot
