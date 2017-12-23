@@ -1,7 +1,6 @@
 *** 하드웨어 & 가상화 ***
 
-1. VxRail with VMware
-2. VxRail with OpenStack 
+1. VxRail 
 
 *** PaaS Platform ***
 
