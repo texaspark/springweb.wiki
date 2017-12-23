@@ -1,10 +1,16 @@
 Welcome to the springweb wiki!
 
+PaaS Platform 
+
+1. Pivotal Cloud Foundry
+2. RedHat OpenShift
+
 DevOps(ALM) 구성
 
 1. 요구사항관리/이슈트랙킹: 
    1) GitLab
-   2) Atlassian Jira 
+   2) Atlassian Jira   
+   3) Pivotal Tracker(SaaS only)  
 
 2. 협업 문서관리
    1) GitLab(Wiki)
@@ -18,7 +24,7 @@ DevOps(ALM) 구성
    1) GitLab(Runner)
    2) Atlssian Bamboo
    3) Jenkins
-   4) Concource
+   4) Pivotal Concource
 
 5. 소스코드 정적분석
    1) Sonarqube
