@@ -65,5 +65,5 @@
 
 2안: PCF + Atlassian set + Sonarqube + qTest + APIgee
 
-3안: PCF + DevOps조합 (PCF번들 Altoros Jenkins or Concource + Atlassian Jira & Confluence + GiLab Community Edition) + Sonarqube + qTest + APIgee
+3안: PCF + DevOps조합 (PCF번들 Altoros Jenkins or Concource + Atlassian Jira & Confluence + GiLab 무료 Community Edition) + Sonarqube + qTest + APIgee
  
