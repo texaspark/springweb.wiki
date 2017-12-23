@@ -66,4 +66,8 @@
 2안: PCF + Atlassian set + Sonarqube + qTest + APIgee
 
 3안: PCF + DevOps조합 (PCF번들 Altoros Jenkins or Concource + Atlassian Jira & Confluence + GiLab 무료 Community Edition) + Sonarqube + qTest + APIgee
- 
+
+4안: PCF + PCF번들 Altors Jenkins or Concource 만 제안
+
+### *** 프로젝트 수행 인건비는 무료 or 솔루션에 묻어? ****  
+
