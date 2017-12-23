@@ -5,25 +5,24 @@
 *** PaaS Platform ***
 
 1. Pivotal Cloud Foundry
-2. RedHat OpenShift
 
 *** DevOps(ALM) 구성 ***
 
-1. 요구사항관리/이슈트랙킹: 
-   1) GitLab
-   2) Atlassian Jira   
+1. 요구사항관리/이슈트랙킹 
+   1) GitLab  
+   2) Atlassian Jira     
    3) Pivotal Tracker(SaaS only)  
 
 2. 협업 문서관리
-   1) GitLab(Wiki)
+   1) GitLab(Wiki) or
    2) Atlassian Confluence
 
 3. 소스코드 저장소
-   1) GitLab
+   1) GitLab 
    2) Atlassian Bitbucket
 
 4. 빌드/배포
-   1) GitLab(Runner)
+   1) GitLab(Runner)  
    2) Atlssian Bamboo
    3) Jenkins
    4) Pivotal Concource
@@ -32,7 +31,7 @@
    1) Sonarqube
 
 6. 테스트 자동화 
-   1) qTest
+   옵션 1) qTest
 
 *** API Gateway ***
 
