@@ -39,11 +39,11 @@
 
 2. Platform 
 
-3. DevOps 
+3. DevOps  
 
-4. API Gatway 
+4. API Gateway 
 
-5. Testing
+5. Migration 및 통합테스트
 
 6. Infra 및 기타
 
