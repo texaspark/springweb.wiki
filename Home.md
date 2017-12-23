@@ -31,7 +31,7 @@
    1) Sonarqube
 
 6. 테스트 자동화 
-   옵션 1) qTest
+   1) qTest
 
 ### *** API Gateway ***
 
