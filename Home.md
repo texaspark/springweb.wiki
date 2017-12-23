@@ -13,7 +13,7 @@
    2) Atlassian Jira     
    3) Pivotal Tracker(SaaS only)  
 
-2. 협업 문서관리
+2. 문서협업
    1) GitLab(Wiki) or
    2) Atlassian Confluence
 
