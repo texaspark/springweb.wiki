@@ -1,0 +1,27 @@
+Welcome to the springweb wiki!
+
+DevOps(ALM) 구성
+
+1. 요구사항관리/이슈트랙킹: 
+   1) GitLab
+   2) Atlassian Jira 
+
+2. 협업 문서관리
+   1) GitLab(Wiki)
+   2) Atlassian Confluence
+
+3. 소스코드 저장소
+   1) GitLab
+   2) Atlassian Bitbucket
+
+4. 빌드/배포
+   1) GitLab(Runner)
+   2) Atlssian Bamboo
+   3) Jenkins
+   4) Concource
+
+5. 소스코드 정적분석
+   1) Sonarqube
+
+6. 테스트 자동화 
+   1) qTest
