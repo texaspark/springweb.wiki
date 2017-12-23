@@ -1,11 +1,9 @@
-Welcome to the springweb wiki!
-
-PaaS Platform 
+*** PaaS Platform ***
 
 1. Pivotal Cloud Foundry
 2. RedHat OpenShift
 
-DevOps(ALM) 구성
+*** DevOps(ALM) 구성 ***
 
 1. 요구사항관리/이슈트랙킹: 
    1) GitLab
@@ -31,3 +29,31 @@ DevOps(ALM) 구성
 
 6. 테스트 자동화 
    1) qTest
+
+*** API Gateway ***
+
+1. APIgee
+
+*** 프로젝트 인건비 ****
+1. PM
+
+2. Platform 
+
+3. DevOps 
+
+4. API Gatway 
+
+5. Testing
+
+6. Infra 및 기타
+
+*** 교육 ***
+1. Spring/Spring boot
+
+2. PCF 
+
+3. DevOps Tool chain
+
+
+
+
