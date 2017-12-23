@@ -2,11 +2,11 @@
 
 1. VxRail 
 
-*** PaaS Platform ***
+### *** PaaS Platform ***
 
 1. Pivotal Cloud Foundry
 
-*** DevOps(ALM) 구성 ***
+### *** DevOps(ALM) 구성 ***
 
 1. 요구사항관리/이슈트랙킹 
    1) GitLab  
@@ -33,11 +33,12 @@
 6. 테스트 자동화 
    옵션 1) qTest
 
-*** API Gateway ***
+### *** API Gateway ***
 
 1. APIgee
 
-*** 프로젝트 인건비 ****
+### *** 프로젝트 인건비 ****
+
 1. PM
 
 2. Platform 
@@ -50,7 +51,8 @@
 
 6. Infra 및 기타
 
-*** 교육 ***
+### *** 교육 ***
+
 1. Spring/Spring boot
 
 2. PCF 
