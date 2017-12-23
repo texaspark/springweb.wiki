@@ -1,3 +1,8 @@
+*** 하드웨어 & 가상화 ***
+
+1. VxRail with VMware
+2. VxRail with OpenStack 
+
 *** PaaS Platform ***
 
 1. Pivotal Cloud Foundry
