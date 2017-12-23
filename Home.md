@@ -61,11 +61,11 @@
 
 ### *** 제안 ***
 
-1안: PCF + GitLab set + Sonarqube + qTest + APIgee
+1안: PCF + GitLab set + Sonarqube + qTest + APIgee(Piovotal 번들)
 
-2안: PCF + Atlassian set + Sonarqube + qTest + APIgee
+2안: PCF + Atlassian set + Sonarqube + qTest + APIgee(Pivotal 번들)
 
-3안: PCF + DevOps조합 (PCF번들 Altoros Jenkins or Concource + Atlassian Jira & Confluence + GiLab 무료 Community Edition) + Sonarqube + qTest + APIgee
+3안: PCF + DevOps조합 (PCF 번들 Altoros Jenkins or Concource + Atlassian Jira & Confluence + GiLab 무료 Community Edition) + Sonarqube + qTest + APIgee(Pivotal 번들)
 
 4안: PCF + PCF번들 Altors Jenkins or Concource 만 제안
 
